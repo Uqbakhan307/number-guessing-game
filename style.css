@@ -1,0 +1,134 @@
+ body {
+        margin: 0;
+        padding: 0;
+        font-family: Poppins, sans-serif;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: #000;
+    }
+
+    .main {
+        width: 360px;
+        padding: 40px;
+        border-radius: 20px;
+        background: rgba(15, 15, 15, 0.4);
+        backdrop-filter: blur(12px);
+        border: 1px solid rgba(255,255,255,0.05);
+
+        /* Softer Neon Glow */
+        box-shadow: 0 0 18px #66ffcc, 0 0 35px #66ffcc55;
+
+        text-align: center;
+        animation: fadeIn 0.8s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: scale(0.92);}
+        to { opacity: 1; transform: scale(1);}
+    }
+
+    h1 {
+        font-size: 28px;
+        letter-spacing: 1px;
+        color: #66ffcc;  /* Lighter neon green */
+        text-shadow: 0 0 8px #66ffcc;
+        margin-bottom: 10px;
+    }
+
+    p {
+        color: #ececec;
+        font-size: 14px;
+        opacity: 0.8;
+        margin-bottom: 20px;
+    }
+
+    input[type="text"] {
+        width: 90%;
+        padding: 12px;
+        font-size: 16px;
+        border-radius: 10px;
+        border: none;
+        outline: none;
+        text-align: center;
+        background: rgba(255,255,255,0.1);
+        color: #66ffcc;
+        letter-spacing: 1px;
+        box-shadow: 0 0 10px #66ffcc44 inset;
+    }
+
+    /* Buttons - LIGHT NEON COLORS */
+    #checkButton, #restartButton {
+        margin-top: 15px;
+        width: 100%;
+        padding: 12px;
+        font-size: 16px;
+        border-radius: 10px;
+        cursor: pointer;
+        transition: 0.25s;
+        font-weight: bold;
+        border: none;
+        letter-spacing: 1px;
+        color: #000;
+    }
+
+    /* Light neon green */
+    #checkButton {
+        background: #7affd9;
+        box-shadow: 0 0 12px #7affd9, 0 0 30px #7affd966;
+    }
+    #checkButton:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 0 22px #7affd9, 0 0 50px #7affd9dd;
+    }
+
+    /* Light neon purple */
+    #restartButton {
+        background: #c084ff;
+        margin-top: 10px;
+        color: white;
+        box-shadow: 0 0 12px #c084ff, 0 0 30px #c084ff66;
+    }
+    #restartButton:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 0 22px #d39aff, 0 0 60px #d39affdd;
+    }
+
+    #result {
+        margin-top: 20px;
+        font-size: 17px;
+        font-weight: 700;
+        color: #66ffcc;
+        /* text-shadow: 0 0 6px #66ffcc; */
+        height: 25px;
+    }
+    /* CHECK BUTTON – Light Neon Green */
+#checkButton {
+    background: #b8ffe9;              /* Very light mint green */
+    box-shadow: 0 0 8px #b8ffe966;
+    color: #000;
+    transition: 0.25s;
+}
+
+#checkButton:hover {
+    background: #a0ffe3;              /* Slightly bright, still light */
+    box-shadow: 0 0 12px #a0ffe3aa;
+    transform: translateY(-2px);
+}
+
+
+/* RESTART BUTTON – Light Neon Purple */
+#restartButton {
+    background: #e3c4ff;              /* Light lavender neon */
+    color: #000;
+    margin-top: 10px;
+    box-shadow: 0 0 8px #e3c4ff66;
+    transition: 0.25s;
+}
+
+#restartButton:hover {
+    background: #d8afff;              /* Soft bright, still light */
+    box-shadow: 0 0 12px #d8afffaa;
+    transform: translateY(-2px);
+}
